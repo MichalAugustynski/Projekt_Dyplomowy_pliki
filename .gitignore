@@ -1,0 +1,7 @@
+*.asv
+*.autosave
+*.slxc
+*.mat
+slprj/
+plcsrc/
+codegen/
